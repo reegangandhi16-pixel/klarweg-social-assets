@@ -1,0 +1,61 @@
+{
+  "id": "gwr-auto-20261231-08",
+  "status": "approved",
+  "level": "A1",
+  "topic": "Essen",
+  "generator_version": "a1-v2",
+  "scheduled_at": "2026-12-31T08:00:00+05:30",
+  "image_url": "https://raw.githubusercontent.com/reegangandhi16-pixel/klarweg-social-assets/main/germanwithreegan/auto/2026-12-31/0800/01.jpg",
+  "image_sha256": "5a5897d69c963ea1a4f8e8f4a1fe1c0da6222a57ebd5c171a6dbe391b757cd5a",
+  "words": [
+    {
+      "article": "das",
+      "german": "Fleisch",
+      "english": "meat"
+    },
+    {
+      "article": "der",
+      "german": "Fisch",
+      "english": "fish"
+    },
+    {
+      "article": "der",
+      "german": "Apfel",
+      "english": "apple"
+    },
+    {
+      "article": "die",
+      "german": "Banane",
+      "english": "banana"
+    },
+    {
+      "article": "die",
+      "german": "Orange",
+      "english": "orange"
+    },
+    {
+      "article": "die",
+      "german": "Kartoffel",
+      "english": "potato"
+    }
+  ],
+  "facebook": {
+    "approved": true,
+    "scheduled_at": "2026-12-31T08:00:00+05:30",
+    "image_url": "https://raw.githubusercontent.com/reegangandhi16-pixel/klarweg-social-assets/main/germanwithreegan/auto/2026-12-31/0800/01.jpg",
+    "caption": "🇩🇪 A1 GERMAN VOCABULARY: Essen (Food)\n\ndas Fleisch = meat\nder Fisch = fish\nder Apfel = apple\ndie Banane = banana\ndie Orange = orange\ndie Kartoffel = potato\n\n💡 Tip: Learn der/die/das with every noun.\n💬 Which word was new for you?\n🌐 https://klarweg.in\n#LearnGerman #GermanA1 #DeutschLernen #LearnWithReegan"
+  },
+  "threads": {
+    "approved": true,
+    "scheduled_at": "2026-12-31T08:00:00+05:30",
+    "image_url": "https://raw.githubusercontent.com/reegangandhi16-pixel/klarweg-social-assets/main/germanwithreegan/auto/2026-12-31/0800/01.jpg",
+    "text": "🇩🇪 A1 Vocabulary — Essen (Food)\ndas Fleisch = meat\nder Fisch = fish\nder Apfel = apple\ndie Banane = banana\ndie Orange = orange\ndie Kartoffel = potato\n\n💬 Which one did you know?\n🌐 https://klarweg.in\n#LearnGerman #GermanA1"
+  },
+  "instagram": {
+    "approved": true,
+    "mode": "image",
+    "scheduled_at": "2026-12-31T08:00:00+05:30",
+    "image_url": "https://raw.githubusercontent.com/reegangandhi16-pixel/klarweg-social-assets/main/germanwithreegan/auto/2026-12-31/0800/01.jpg",
+    "caption": "🇩🇪 A1 GERMAN VOCABULARY: Essen (Food)\n\ndas Fleisch = meat\nder Fisch = fish\nder Apfel = apple\ndie Banane = banana\ndie Orange = orange\ndie Kartoffel = potato\n\n💡 Tip: Learn der/die/das with every noun.\n💬 Which word was new for you?\n🌐 https://klarweg.in\n#LearnGerman #GermanA1 #DeutschLernen #LearnWithReegan"
+  }
+}
